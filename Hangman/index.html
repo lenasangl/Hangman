@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hangman</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+<nav>
+  <a href="index.html">Spiel</a> |
+  <a href="addword.html">Wort hinzufügen</a>
+</nav>
+<header>
+  <!-- Der <header>-Tag wird verwendet, um den Kopfbereich der Seite zu kennzeichnen -->
+  <h1>Hangman</h1>
+  <button id="DinoMode">🦖Zu Dino-Modus wechseln🦖</button>
+</header>
+<main>
+
+
+
+  <!-- Der <main>-Tag wird verwendet, um den Hauptinhalt der Seite zu kennzeichnen -->
+  <article class="flex">
+    <!-- Der <article>-Tag wird verwendet, um einen in sich geschlossenen, inhaltlich relevanten Abschnitt darzustellen -->
+    <canvas id="hangmanCanvas" width="400" height="400"></canvas>
+    <div>
+    <!-- Der <canvas>-Tag wird verwendet, um Grafiken und Zeichnungen darzustellen -->
+    <section>
+      <!-- Der <section>-Tag wird verwendet, um logische Abschnitte innerhalb des Artikels zu kennzeichnen -->
+      <h2>Guess the word:</h2>
+      <!-- Der <h2>-Tag wird verwendet, um eine Überschrift innerhalb der Sektion zu kennzeichnen -->
+      <p id="word"></p>
+      <!-- Der <p>-Tag wird verwendet, um einen Absatz innerhalb der Sektion zu kennzeichnen -->
+    </section>
+    <section>
+      <h2>Guess a letter:</h2>
+      <input type="text" id="guessInput">
+      <!-- Der <input>-Tag wird verwendet, um ein Eingabefeld darzustellen -->
+      <button class="checkGuess">Check</button>
+    </section>
+    <section>
+      <p id="result"></p>
+    </section>
+
+
+    <!-- Hier befindet sich die Erweiterung: richtige und falsche Rateversuche anzeigen - es werden 2 neue Absätze hinzugefügt-->
+      <section>
+        <h2>Bereits geratene Buchstaben:</h2>
+        <!-- richtige Rateversuche -->
+        <p><strong>Richtige Versuche:</strong> <span id="correctGuesses"></span></p>
+        <!-- falsche Rateversuche -->
+        <p><strong>Falsche Versuche:</strong> <span id="wrongGuesses"></span></p>
+      </section>
+
+
+    </div>
+  </article>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

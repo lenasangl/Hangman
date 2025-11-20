@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Word</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <a href="index.html">Spiel</a> |
+    <a href="addword.html">Wort hinzufügen</a>
+</nav>
+<header>
+    <!-- Der <header>-Tag wird verwendet, um den Kopfbereich der Seite zu kennzeichnen -->
+    <h1>Neues Wort hinzufügen</h1>
+</header>
+<main>
+    <form id="wordForm">
+        <input type="text" id="newWord" required>
+        <button type="submit">Hinzufügen</button>
+    </form>
+    <p id="message"></p>
+
+    <section>
+        <h3>📝 Aktuelle Wörter in der Datenbank:</h3>
+        <ul id="wordList"></ul>
+    </section>
+
+    <script src="js/addword.js"></script>
+</main>
+</body>
+</html>
